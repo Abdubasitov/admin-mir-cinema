@@ -10,6 +10,7 @@ import Clients from './admin/pages/Clients'
 import Mailings from './admin/pages/Mailings'
 import Expenses from './admin/pages/Expenses'
 import Bar from './admin/pages/Bar'
+import Ads from './admin/pages/Ads'
 
 export default function App() {
   return (
@@ -30,6 +31,7 @@ export default function App() {
               <Route path="mailings" element={<Mailings />} />
               <Route path="expenses" element={<Expenses />} />
               <Route path="bar" element={<Bar />} />
+              <Route path="ads" element={<Ads />} />
               <Route path="*" element={<Navigate to="/admin/dashboard" replace />} />
             </Routes>
           </AdminLayout>

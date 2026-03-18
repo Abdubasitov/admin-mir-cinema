@@ -2,7 +2,7 @@ import { ReactNode, useState } from 'react'
 import { NavLink, useNavigate } from 'react-router-dom'
 import {
   LayoutDashboard, CalendarDays, Ticket, Film, Armchair, Tag,
-  Users, Megaphone, Receipt, Popcorn, Bell, Plus, ChevronRight, Clapperboard
+  Users, Megaphone, Receipt, Popcorn, Bell, Plus, ChevronRight, Clapperboard, Monitor
 } from 'lucide-react'
 import { ToastProvider } from './UI'
 
@@ -16,6 +16,7 @@ const NAV = [
     { to: 'films', label: 'Фильмы', Icon: Film },
     { to: 'halls', label: 'Залы и кресла', Icon: Armchair },
     { to: 'prices', label: 'Цены и категории', Icon: Tag },
+    { to: 'ads', label: 'Рекламные баннеры', Icon: Monitor },
   ]},
   { section: 'Клиенты', items: [
     { to: 'clients', label: 'База клиентов', Icon: Users },
@@ -31,6 +32,7 @@ const PAGE_TITLES: Record<string, string> = {
   dashboard:'Панель управления', schedule:'Расписание сеансов', bookings:'Бронирования',
   films:'Фильмы', halls:'Залы и кресла', prices:'Цены и категории',
   clients:'База клиентов', mailings:'Рассылки', expenses:'Учёт расходов', bar:'Бар / Допродажи',
+  ads:'Рекламные баннеры',
 }
 
 export default function AdminLayout({ children }: { children: ReactNode }) {
