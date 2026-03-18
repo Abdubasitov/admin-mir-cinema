@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Serif+Display:ital@0;1&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #080a14;
+  --sf0: #0e1120;
+  --sf1: #141829;
+  --sf2: #1a1f33;
+  --sf3: #20263e;
+  --br0: rgba(255,255,255,0.04);
+  --br1: rgba(255,255,255,0.08);
+  --br2: rgba(255,255,255,0.14);
+  --ac: #d94f8e;
+  --ac2: #f07340;
+  --ac3: #5b9cf6;
+  --tx: #eef0fa;
+  --tx2: #7480a0;
+  --tx3: #a0abcc;
+  --grn: #20daa8;
+  --red: #f04f6a;
+  --ylw: #f5c842;
+  --fn: 'Bricolage Grotesque', sans-serif;
+  --fs: 'DM Serif Display', serif;
+  --sw: 258px;
+  --r: 10px;
+  --rl: 14px;
+  --rxl: 18px;
+}
+
+html { font-size: 14px; }
+body {
+  font-family: var(--fn);
+  background: var(--bg);
+  color: var(--tx);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+button { font-family: var(--fn); cursor: pointer; }
+input, select, textarea { font-family: var(--fn); }
+a { text-decoration: none; color: inherit; }
